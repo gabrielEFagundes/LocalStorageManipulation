@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tasks on localStorage??</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="container m-top">
+        <h1>Start by creating a new task!</h1>
+    </div>
+    <div class="container forms">
+        <form class="form">
+            <input type="text" placeholder="Title..." name="title">
+            <input type="text" placeholder="Description..." name="description">
+            <input type="date" placeholder="Date..." name="date">
+            <button type="submit" class="submitBtn">Add</button>
+        </form>
+    </div>
+
+    <h2 class="welcome">Your tasks:</h2>
+    <div class="container tasks-container">
+        <div>
+            You have no tasks!
+            <button class="reload-btn">&olarr;</button>
+        </div>
+        <div class="tasks hidden">
+            <p class="task-title"></p>
+            <p class="task-desc"></p>
+            <p class="task-date"></p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
