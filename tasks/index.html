@@ -7,21 +7,24 @@
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+    <header>
+        <button id="dark-modeBtn" class="dark-mode">Dark Mode</button>
+    </header>
     <div class="container m-top">
         <h1>Start by creating a new task!</h1>
     </div>
     <div class="container forms">
         <form class="form">
-            <input type="text" placeholder="Title..." name="title">
-            <input type="text" placeholder="Description..." name="description">
-            <input type="date" placeholder="Date..." name="date">
+            <input type="text" placeholder="Title..." name="title" class="form-input">
+            <input type="text" placeholder="Description..." name="description" class="form-input">
+            <input type="date" placeholder="Date..." name="date" class="form-input">
             <button type="submit" class="submitBtn">Add</button>
         </form>
     </div>
 
     <h2 class="welcome">Your tasks:</h2>
     <div class="container tasks-container">
-        <div>
+        <div id="no-tasks">
             You have no tasks!
             <button class="reload-btn">&olarr;</button>
         </div>
@@ -33,5 +36,6 @@
     </div>
 
     <script src="./script.js"></script>
+    <script src="../darkmode.js"></script>
 </body>
 </html>

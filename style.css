@@ -110,3 +110,23 @@ form{
 .reload-btn:focus{
     outline: none;
 }
+
+#dark-modeBtn{
+    margin-left: 2rem;
+    margin-top: 2rem;
+    border: solid #fff 2px;
+}
+
+.dark-mode{
+    background-color: #1F2022;
+    color: #fff;
+}
+
+.dark-mode .form-input{
+    background-color: #1F2022;
+    color: #6e6e6e;
+}
+
+.dark-mode .form-input ::picker-icon{
+    background-color: #fff;
+}

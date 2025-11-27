@@ -1,5 +1,4 @@
-let num = 0;
-let hasTask = false;
+let num;
 const tasksContainer = document.querySelector('.tasks-container');
 const reloadBtn = document.querySelector('.reload-btn');
 
@@ -13,11 +12,19 @@ document.querySelector('.submitBtn').addEventListener('click', (event) => {
         obj[`${key}`] = val;
     }
 
-    hasTask = obj ? true : false;
-
     localStorage.setItem(`task${num++}`, JSON.stringify(obj));
 })
 
 reloadBtn.addEventListener('click', () => {
-    
+    let tasksData;
+
+    if(localStorage.length > 0){
+        for(let i = 0; i < localStorage.length; i++){
+            tasksData = JSON.parse(localStorage.getItem(`task${i}`));
+            // document.querySelector(".task-title").innerHTML = localStorage.getItem("task1").title;
+        }
+    }
+    console.log(tasksData);
 })
+
+// I'll finish this later, really later.
